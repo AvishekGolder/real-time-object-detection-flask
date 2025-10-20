@@ -1,0 +1,166 @@
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+}
+
+.card-header {
+    border-radius: 12px 12px 0 0 !important;
+    font-weight: 600;
+}
+
+/* Statistics */
+.stat-item {
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.stat-item h6 {
+    color: #6c757d;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.stat-item h3 {
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Detection List */
+#detectionsList {
+    max-height: 300px;
+}
+
+.detection-item {
+    background: #f8f9fa;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    border-left: 4px solid #28a745;
+    transition: background 0.2s;
+}
+
+.detection-item:hover {
+    background: #e9ecef;
+}
+
+.detection-class {
+    font-weight: 600;
+    color: #212529;
+    font-size: 0.95rem;
+}
+
+.detection-confidence {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+.confidence-badge {
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+}
+
+
+#placeholder {
+    padding: 60px 20px;
+}
+
+
+#loadingSpinner {
+    padding: 100px 0;
+}
+
+/* Result Image/Video */
+#resultImage, #resultVideo {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Webcam */
+#webcam {
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Range Slider */
+.form-range::-webkit-slider-thumb {
+    background: #667eea;
+}
+
+.form-range::-moz-range-thumb {
+    background: #667eea;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container-fluid {
+        padding: 10px;
+    }
+    
+    .card {
+        margin-bottom: 15px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.detection-item {
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+#detectionChart {
+    max-height: 250px;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
